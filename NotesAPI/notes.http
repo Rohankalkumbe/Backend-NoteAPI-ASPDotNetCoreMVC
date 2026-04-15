@@ -1,0 +1,29 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+
+
+### Create a new note
+POST https://localhost:7202/api/notes
+Content-Type: application/json
+
+{
+  "title": "Third",
+  "content": "This is my Third Request"
+}
+
+### Get all notes
+GET https://localhost:7202/api/notes
+
+### Get note by ID
+GET https://localhost:7202/api/notes/2
+
+### Update a note
+PUT https://localhost:7202/api/notes/4
+Content-Type: application/json
+
+{
+  "title": "Dot Net",
+  "content": "This note has been updated"
+}
+
+### Delete a note
+DELETE https://localhost:7202/api/notes/6
